@@ -1,225 +1,90 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#072b40">
-  <meta name="description" content="Florindo Sistemas e Florindo Educação: apostilas Caminhos de Projeto de Vida, materiais didáticos sob medida e sistemas escolares. Soluções também para beleza, saúde e negócios.">
-  <meta property="og:title" content="Florindo | Educação, Caminhos e Sistemas">
-  <meta property="og:description" content="Conheça Caminhos de Projeto de Vida, nossos materiais didáticos e sistemas escolares. Educação e tecnologia sob medida.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://liimaaarl-art.github.io/florindo-sistemas/">
-  <link rel="canonical" href="https://liimaaarl-art.github.io/florindo-sistemas/">
-  <meta property="og:image" content="https://liimaaarl-art.github.io/florindo-sistemas/assets/business-1536.webp">
-  <title>Florindo | Educação, Caminhos e Sistemas</title>
-  <link rel="icon" href="assets/logo-florindo.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="assets/business-1536.webp" imagesrcset="assets/business-768.webp 768w, assets/business-1536.webp 1536w" imagesizes="(max-width: 760px) calc(100vw - 40px), 55vw">
-  <link rel="stylesheet" href="style.css?v=20261013-publicos">
-  <link rel="stylesheet" href="audiences.css?v=20261013-proporcao">
-  <link rel="stylesheet" href="education.css?v=20261013-diario">
-  <link rel="stylesheet" href="reorganize.css?v=20261016-caminhos">
-  <script src="app.js?v=20261016-caminhos" defer></script>
-  <script src="audiences.js?v=20261013-publicos" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Florindo Sistemas | Sistemas sob medida, automações e IA</title>
+<meta name="description" content="Desenvolvemos sistemas de gestão, sites e automações com inteligência artificial para clínicas, comércio e prestadores de serviços. Converse com a Florindo Sistemas.">
+<link rel="canonical" href="https://florindosistemas.com.br/">
+<link rel="icon" href="/assets/logo-florindo.svg">
+<meta property="og:title" content="Florindo Sistemas | Tecnologia para o seu negócio">
+<meta property="og:description" content="Sistemas personalizados, sites e automações para simplificar a rotina da sua empresa.">
+<meta property="og:image" content="https://florindosistemas.com.br/assets/business-1536.webp">
+<meta property="og:url" content="https://florindosistemas.com.br/">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;color:#092f46;font:17px/1.55 Arial,sans-serif;background:#fbfcfa}
+a{color:inherit;text-decoration:none}button,select{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #edaa1c;outline-offset:4px}
+.wrap{width:min(1170px,90%);margin:auto}
+header,.brand,nav,.btn,.actions,footer,.tag{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:20px 0}
+.brand{gap:10px;font-weight:900;font-size:21px;line-height:1;letter-spacing:.5px}
+.brand img{width:58px;border-radius:50%}.brand small{display:block;color:#007873;letter-spacing:5px;font-size:11px;margin-top:6px}
+nav{gap:34px;font-size:15px;font-weight:600}nav a:hover,footer a:hover{color:#00817a}
+.btn{display:inline-flex;justify-content:center;gap:14px;padding:15px 23px;border-radius:12px;background:#00766f;color:white;border:0;font-weight:700;font-size:16px;transition:background .2s}
+.btn:hover{background:#005954}.btn:after,.grid a:after{content:'';display:inline-block;width:8px;height:8px;border-top:2px solid;border-right:2px solid}.grid a:after{margin-left:9px}header .btn{background:#0b344c;padding:12px 20px;font-size:15px}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:64px 0 100px}
+.tag{font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:bold;color:#00766f;gap:11px}
+.tag:before{content:'';width:32px;height:3px;background:#efaa24}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.04;letter-spacing:-.055em}
+h1{font-size:clamp(48px,5.25vw,74px);margin:24px 0}em{font-style:normal;color:#007b74}
+p{color:#496173}.hero p{font-size:19px;max-width:470px}.actions{margin-top:32px;gap:24px;flex-wrap:wrap}.actions a+a{font-size:15px;font-weight:bold;border-bottom:1px solid #87b4af}
+.photo{position:relative;isolation:isolate}.photo>img{width:100%;display:block;aspect-ratio:1.12;object-fit:cover;border-radius:28px 110px 28px 28px}
+.photo:before{content:'';position:absolute;inset:11% -3% -3% 22%;background:#0b8980;border-radius:24px 100px 38px 24px;z-index:-1}
+.note{position:absolute;bottom:6%;left:-6%;background:white;border-radius:16px;padding:16px 20px;display:flex;align-items:center;gap:14px;box-shadow:0 10px 35px #092f4629;font-size:16px}
+.note small{display:block;color:#527080}.note i{font:24px/44px sans-serif;color:#00766f;background:#def6ed;width:44px;text-align:center;border-radius:50%}
+section:not(.hero){padding:80px 0}h2{font-size:clamp(36px,4vw,52px);margin:18px 0 36px}
+#solucoes{background:#092f46;color:white}#solucoes .tag{color:#76ded1}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:38px}
+h3{font-size:23px;letter-spacing:-.03em;line-height:1.2;margin:18px 0 12px}
+.grid p{font-size:16px}#solucoes p{color:#cedfe6}
+svg{width:36px;height:36px;stroke:#71e0cc;stroke-width:1.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.grid img{width:100%;display:block;aspect-ratio:1.65;object-fit:cover;border-radius:18px}
+.grid a{display:inline-block;margin-top:16px;color:#006961;font-weight:bold;font-size:15px}.grid a:hover{text-decoration:underline}
+#contato{background:#e1f3ef}.contact{display:grid;grid-template-columns:1.2fr 1fr;gap:8%;align-items:center}.contact h2{margin-bottom:18px}
+label{font-weight:bold;font-size:15px}select{width:100%;padding:15px 10px;color:inherit;border:1px solid #91bcb5;border-radius:10px;background:white;margin:8px 0 15px}.contact .btn{width:100%}footer{font-size:14px;gap:16px;flex-wrap:wrap;padding:32px 0}
+@media(max-width:920px){nav{display:none}.hero{grid-template-columns:1fr;padding:36px 0 70px;gap:34px}.hero p{max-width:620px}.photo{margin:0 3%}.photo>img{aspect-ratio:1.5;border-radius:18px 64px 18px 18px}.note{left:-3%;bottom:-12px;font-size:14px;padding:11px 14px}.grid,.contact{grid-template-columns:1fr;gap:32px}section:not(.hero){padding:54px 0}.grid img{max-height:320px}.actions{gap:16px;margin-top:22px}.actions .btn{font-size:15px;padding:14px}.hero p{font-size:17px}h1{font-size:clamp(40px,10.5vw,62px)}header .btn{font-size:13px;padding:11px;gap:6px}.brand img{width:42px}.brand{font-size:16px;gap:6px}.brand small{font-size:9px;letter-spacing:3.5px}.tag{font-size:10px}footer{flex-direction:column;align-items:start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-<body>
-  <svg class="svg-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
-    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
-    <!-- WhatsApp mark: Simple Icons, https://github.com/simple-icons/simple-icons -->
-    <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
-    <symbol id="icon-system" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 9h4m-4 4h8"/></symbol>
-    <symbol id="icon-mobile" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 6h4m-3 12h2"/></symbol>
-    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z"/></symbol>
-    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
-  </defs></svg>
-  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
-  <header class="site-header">
-    <div class="container header-row">
-      <a class="brand" href="#inicio" aria-label="Florindo Sistemas, início"><img src="assets/logo-florindo.svg" width="48" height="48" alt=""><span>FLORINDO<small>SISTEMAS</small></span></a>
-      <nav id="mainNav" class="main-nav" aria-label="Navegação principal"><a href="#florindo">A Florindo</a><a href="#educacao">Florindo Educação</a><a href="#sistemas">Sistemas</a><a href="#sistemas-escolares">Para escolas</a><a class="nav-cta" href="#contato">Vamos conversar <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a></nav>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-controls="mainNav" aria-expanded="false"><span></span><span></span><span></span></button>
-    </div>
-  </header>
-  <main id="conteudo">
-    <section class="hero" id="inicio">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow light" id="heroLabel">EDUCAÇÃO, TECNOLOGIA E SOLUÇÕES SOB MEDIDA.</span>
-          <h1 id="heroTitle">Educação e tecnologia<br>para abrir <span>novos caminhos.</span></h1>
-          <p id="heroDescription">Conheça a Florindo Sistemas: unimos materiais didáticos e tecnologia para apoiar escolas, educadores e negócios. Da apostila à gestão, criamos soluções com você.</p>
-          <div class="hero-actions"><a id="heroCta" class="button button-cyan" href="#educacao">Conheça a Florindo Educação <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a><a class="secondary-link" href="#florindo">Conheça a Florindo Sistemas</a></div>
-          <div class="hero-highlights"><span><svg aria-hidden="true"><use href="#icon-check"/></svg>Sob medida</span><span><svg aria-hidden="true"><use href="#icon-check"/></svg>Atendimento próximo</span></div>
-        </div>
-        <div class="hero-visual">
-          <img id="heroImage" src="assets/business-1536.webp" srcset="assets/business-768.webp 768w, assets/business-1536.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), 55vw" width="1536" height="1024" fetchpriority="high" alt="Profissionais trabalhando juntos com um notebook em um escritório.">
-          <div class="image-label"><span class="status-dot"></span><span id="heroImageLabel">Pessoas no centro. Tecnologia a favor.</span></div>
-        </div>
-      </div>
-      <div class="container hero-bottom">
-        <span class="hero-bottom-label">TECNOLOGIA QUE ACOMPANHA VOCÊ</span>
-        <div class="hero-journey"><a href="#educacao">01 · Florindo Educação ↗</a><a href="#sistemas">02 · Sistemas ↗</a></div>
-      </div>
-    </section>
-
-    <section class="section florindo-intro" id="florindo">
-      <div class="container intro-grid">
-        <div><span class="eyebrow">CONHEÇA A FLORINDO SISTEMAS</span><h2>O seu jeito de trabalhar.<br>A nossa forma de <span>criar.</span></h2></div>
-        <div><p>Criamos soluções para quem ensina, aprende e empreende. A <strong>Florindo Educação</strong> desenvolve apostilas e projetos didáticos, com destaque para a edição <strong>Caminhos de Projeto de Vida.</strong></p><p>Na tecnologia, nosso carro-chefe são os <strong>sistemas escolares</strong>. Também desenvolvemos sistemas, aplicativos, sites e automações para profissionais autônomos e empresas de beleza, saúde, comércio e serviços.</p><a class="text-link" href="#sobre">Veja como construímos seu projeto <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a></div>
-      </div>
-    </section>
-
-    <section class="section editorial" id="educacao">
-      <div class="container">
-        <div class="section-heading"><div><span class="eyebrow">01 / FLORINDO EDUCAÇÃO</span><h2>Aprender a escolher.<br>Descobrir novos <span>caminhos.</span></h2></div><p>Desenvolvemos materiais didáticos que conectam conteúdo, reflexão e prática. Nosso destaque editorial é <strong>Caminhos · Projeto de Vida.</strong></p></div>
-        <div class="caminhos-grid">
-          <a class="book-cover" href="assets/caminhos-capa.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar capa real da apostila Caminhos do 6º ano"><img src="assets/caminhos-capa.webp" width="774" height="1095" loading="lazy" alt="Capa da apostila Caminhos, Projeto de Vida, 6º ano, edição 2027, da Florindo Educação."></a>
-          <div class="caminhos-copy"><span class="edition-tag">EM DESTAQUE · EDIÇÃO CAMINHOS</span><h3>Projeto de Vida<br>que se vive na prática.</h3><p>Uma proposta para o estudante se conhecer, fortalecer relações e transformar ideias em atitudes. Histórias, conversas e atividades aproximam o aprendizado das situações do dia a dia.</p><p>Conheça uma amostra do <strong>caderno do estudante do 6º ano, edição 2027</strong>: 32 aulas organizadas em quatro bimestres, com espaço para registros, autoavaliação, projetos colaborativos e o jogo recortável <strong>Rotas &amp; Escolhas.</strong></p>
-          <ul class="caminhos-topics"><li><strong>Autoconhecimento</strong><span>Identidade, autoimagem e escolhas.</span></li><li><strong>Convivência</strong><span>Respeito, empatia e diversidade.</span></li><li><strong>Protagonismo</strong><span>Escuta, colaboração e projetos.</span></li><li><strong>Responsabilidade</strong><span>Hábitos, atitudes e próximos passos.</span></li></ul>
-          <a class="button button-sector" href="https://wa.me/5519935024102?text=Ol%C3%A1%21%20Quero%20conhecer%20a%20edi%C3%A7%C3%A3o%20Caminhos%20de%20Projeto%20de%20Vida%20para%20minha%20escola." target="_blank" rel="noopener noreferrer">Conheça Caminhos para sua escola <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
-          </div>
-        </div>
-        <div class="sample-heading"><div><span class="eyebrow">POR DENTRO DE CAMINHOS</span><h3>Um pouco do que acontece em cada aula.</h3></div><p>Páginas reais do material do 6º ano. Toque nas imagens para ampliar.</p></div>
-        <div class="sample-grid">
-          <figure><a href="assets/caminhos-historia.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar página 10, história e reflexão"><img src="assets/caminhos-historia.webp" width="774" height="1095" loading="lazy" alt="Página 10: Boas-vindas, meu novo ciclo. História dos personagens e perguntas para conversar."></a><figcaption><strong>01 · Histórias que abrem conversas</strong><span>Um ponto de partida para olhar a própria realidade.</span></figcaption></figure>
-          <figure><a href="assets/caminhos-aula.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar página 11, atividade prática"><img src="assets/caminhos-aula.webp" width="774" height="1095" loading="lazy" alt="Página 11: Mala de expectativas em duplas, com orientações e espaços de participação."></a><figcaption><strong>02 · Experiências em grupo</strong><span>Atividades para experimentar, escutar e colaborar.</span></figcaption></figure>
-          <figure><a href="assets/caminhos-registro.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar página 12, registro do estudante"><img src="assets/caminhos-registro.webp" width="774" height="1095" loading="lazy" alt="Página 12: O que eu percebi? Espaço para registrar descobertas e estratégias."></a><figcaption><strong>03 · Registro das descobertas</strong><span>Reflexões que ajudam a perceber o próprio percurso.</span></figcaption></figure>
-        </div>
-        <div class="editorial-more"><div><span class="eyebrow">MATERIAIS DIDÁTICOS SOB MEDIDA</span><h3>Outros objetivos.<br>O mesmo cuidado com o conteúdo.</h3><p>Também desenvolvemos apostilas para preparatórios de vestibulares, ENEM, concursos militares e outros projetos educacionais. Conteúdo, organização e linguagem são planejados conforme o público e a proposta da instituição.</p></div><div><span class="material-pill">Vestibulares e ENEM</span><span class="material-pill">Preparatórios militares</span><span class="material-pill">Projetos de escolas e cursos</span><a class="text-link" href="https://wa.me/5519935024102?text=Ol%C3%A1%21%20Quero%20desenvolver%20um%20material%20did%C3%A1tico%20com%20a%20Florindo%20Educa%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Converse sobre seu material <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a></div></div>
-      </div>
-    </section>
-
-    <section class="section systems-intro" id="sistemas"><div class="container"><div class="section-heading"><div><span class="eyebrow">02 / SISTEMAS FLORINDO</span><h2>A educação é o nosso foco.<br>A personalização é o nosso <span>jeito de criar.</span></h2></div><p><strong>Os sistemas escolares são nosso carro-chefe.</strong> Também desenvolvemos sistemas para profissionais autônomos, clínicas e empresas, sempre a partir da rotina de quem vai usar.</p></div><nav class="system-routes" aria-label="Conheça nossos sistemas"><a class="primary-route" href="#sistemas-escolares"><span>CARRO-CHEFE</span><strong>Sistemas escolares ↗</strong><small>Diário de classe, notas, boletins e famílias</small></a><a href="#beleza"><span>BELEZA</span><strong>Barbearias e salões ↗</strong><small>Agenda, clientes e recebimentos</small></a><a href="#saude"><span>SAÚDE</span><strong>Fisioterapia e pilates ↗</strong><small>Pacientes, avaliações e atendimentos</small></a><a href="#comercio"><span>OUTROS NEGÓCIOS</span><strong>Comércio e serviços ↗</strong><small>Vendas, estoque e gestão</small></a></nav></div></section>
-
-    <section class="section education education-diary" id="sistemas-escolares">
-      <div class="container">
-        <div class="edu-intro">
-          <div><span class="edu-specialty">NOSSO CARRO-CHEFE EM TECNOLOGIA</span><span class="eyebrow">SISTEMAS ESCOLARES · FLORINDO</span><h2>O diário de classe da sua escola.<br><span>Da chamada ao boletim.</span></h2></div>
-          <div class="edu-intro-copy"><p>Uma solução que aproxima <strong>professores, coordenação e famílias</strong>, com um olhar específico para a rotina pedagógica e para cada etapa da vida escolar.</p><a class="button button-sector" href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20Di%C3%A1rio%20de%20Classe%20da%20Florindo%20Educa%C3%A7%C3%A3o%2C%20com%20chamada%2C%20boletins%20e%20comunicados%20para%20as%20fam%C3%ADlias." target="_blank" rel="noopener noreferrer">Conheça o Diário de Classe <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a></div>
-        </div>
-
-        <figure class="edu-system-figure" id="diario-florindo">
-          <div class="edu-system-caption"><div><span class="edu-caption-dot"></span><strong>Diário de Classe · Florindo Educação</strong></div><span>Visual inspirado no aplicativo Florindo Sistemas</span></div>
-          <a class="edu-system-image-link" href="assets/education-diary-desktop.svg" target="_blank" rel="noopener noreferrer" aria-label="Abrir a imagem ilustrativa do Diário de Classe em tamanho maior">
-            <picture><source media="(max-width: 620px)" srcset="assets/education-diary-mobile.svg" type="image/svg+xml" width="760" height="1120"><img src="assets/education-diary-desktop.svg" width="1440" height="940" loading="lazy" alt="Diário de Classe Florindo Educação com menu azul e dourado, chamada dos alunos, registro do conteúdo da aula, boletim individual e comunicados aos pais. Dados fictícios."></picture>
-          </a>
-          <figcaption><span>Uma visão da rotina escolar, do registro em sala de aula ao acompanhamento das famílias.</span><a href="assets/education-diary-desktop.svg" target="_blank" rel="noopener noreferrer">Ampliar imagem ↗</a></figcaption>
-        </figure>
-
-        <div class="edu-feature-grid">
-          <article><span class="edu-feature-mark">01</span><h3>Chamada e diário de classe</h3><p>Presença e ausência por aluno, conteúdo trabalhado, registros da aula e organização das turmas em uma rotina própria para o professor.</p><span class="edu-feature-detail">Chamada · Conteúdo · Registros pedagógicos</span></article>
-          <article><span class="edu-feature-mark">02</span><h3>Notas e boletins</h3><p>Avaliações por componente curricular e período, acompanhamento do desempenho e boletim individual para dar clareza à evolução do aluno.</p><span class="edu-feature-detail">Avaliações · Bimestres · Boletim individual</span></article>
-          <article><span class="edu-feature-mark">03</span><h3>Comunicados com os pais</h3><p>Avisos, reuniões e informações importantes da escola organizados para as famílias, com os canais de comunicação definidos para cada projeto.</p><span class="edu-feature-detail">Avisos escolares · Reuniões · Famílias</span></article>
-        </div>
-
-        <div class="edu-classroom-grid">
-          <figure class="edu-classroom-photo"><img src="assets/education-classroom-768.webp" srcset="assets/education-classroom-768.webp 768w, assets/education-classroom-1536.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), 49vw" width="1536" height="1024" loading="lazy" alt="Professora em sala de aula registrando a chamada em um tablet, com alunos ao fundo."><figcaption>Tecnologia presente na sala de aula.</figcaption></figure>
-          <div class="edu-classroom-copy"><span class="eyebrow">FEITO PARA QUEM VIVE A EDUCAÇÃO</span><h3>O sistema acompanha a escola.<br><span>O professor acompanha o aluno.</span></h3><p>Na sala de aula, no planejamento pedagógico e na comunicação com as famílias, cada informação faz parte de uma história maior.</p><ol class="edu-workflow"><li><span>01</span><div><strong>Na sala de aula</strong><p>O professor faz a chamada e registra o que foi trabalhado com a turma.</p></div></li><li><span>02</span><div><strong>Na coordenação</strong><p>A escola acompanha registros, avaliações, frequência e necessidades dos alunos.</p></div></li><li><span>03</span><div><strong>Com as famílias</strong><p>Boletins e comunicados ajudam a aproximar os responsáveis da rotina escolar.</p></div></li></ol></div>
-        </div>
-
-        <div class="edu-project-note"><p><strong>Imagens ilustrativas e dados fictícios.</strong> O layout é editável e pode ser adaptado à identidade e às necessidades de cada escola. Funcionalidades e canais de comunicação são definidos na proposta.</p><a class="text-link" href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20Di%C3%A1rio%20de%20Classe%20da%20Florindo%20Educa%C3%A7%C3%A3o%2C%20com%20chamada%2C%20boletins%20e%20comunicados%20para%20as%20fam%C3%ADlias." target="_blank" rel="noopener noreferrer">Vamos conversar sobre sua escola <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a></div>
-      </div>
-    </section>
-
-    <section class="section sector-section beauty-sector" id="beleza">
-      <div class="container">
-        <div class="section-heading"><div><span class="eyebrow">BARBEARIAS E SALÕES DE BELEZA</span><h2>Mais tempo para atender.<br>Mais clareza para <span>gerir.</span></h2></div><p>Horários, profissionais, serviços e recebimentos podem ficar mais organizados em uma solução pensada para a sua rotina.</p></div>
-        <div class="sector-showcase">
-          <div class="sector-photos beauty-photos">
-            <figure><img class="" src="assets/barbershop-768.webp" style="width:100%;height:auto;object-fit:contain" srcset="assets/barbershop-768.webp 768w, assets/barbershop-1536.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), 48vw" width="1536" height="1024" loading="lazy" alt="Barbeiro atendendo um cliente em uma barbearia organizada e acolhedora."><figcaption>Barbearias <span>Do corte ao próximo agendamento.</span></figcaption></figure>
-            <figure><img class="" src="assets/beauty-salon-768.webp" style="width:100%;height:auto;object-fit:contain" srcset="assets/beauty-salon-768.webp 768w, assets/beauty-salon-1536.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), 48vw" width="1536" height="1024" loading="lazy" alt="Cabeleireira atendendo uma cliente em um salão de beleza iluminado."><figcaption>Salões de beleza <span>Cada serviço, cada profissional, cada cliente.</span></figcaption></figure>
-          </div>
-          <div class="system-preview" data-demo="beauty">
-            <div class="preview-caption"><span class="preview-dot"></span>EXEMPLO DE SISTEMA <span class="preview-fictitious">Dados fictícios</span></div>
-            <div class="preview-tabs" role="tablist" aria-label="Exemplos para beleza">
-              <button id="beauty-tab-barber" role="tab" aria-selected="true" aria-controls="beauty-demo-panel" tabindex="0" data-demo-option="barber">Barbearia</button>
-              <button id="beauty-tab-salon" role="tab" aria-selected="false" aria-controls="beauty-demo-panel" tabindex="-1" data-demo-option="salon">Salão de beleza</button>
-            </div>
-            <div id="beauty-demo-panel" class="preview-panel" role="tabpanel" aria-labelledby="beauty-tab-barber" tabindex="0">
-              <div class="preview-brand"><span class="mini-mark">F</span><div><strong data-demo-brand>Florindo · Barbearia</strong><span>Gestão do seu negócio</span></div><span class="preview-avatar" aria-hidden="true">RF</span></div>
-              <div class="preview-heading"><div><span>UMA ROTINA MAIS ORGANIZADA</span><h3 data-demo-title>Agenda da equipe</h3></div><span class="preview-badge">Dia de exemplo</span></div>
-              <div class="preview-metrics"><div><span>Agendamentos</span><strong data-metric="0">8</strong></div><div><span>Profissionais</span><strong data-metric="1">2</strong></div><div><span>Confirmados</span><strong data-metric="2">6</strong></div></div>
-              <div class="preview-list-title"><strong>Próximos atendimentos</strong><span>Horário · Serviço · Profissional</span></div>
-              <div class="appointment-list" data-demo-appointments>
-                <div class="appointment"><time>09:00</time><div><strong>Corte masculino</strong><span>Cliente 01 · Profissional A</span></div><span class="status confirmed">Confirmado</span></div>
-                <div class="appointment"><time>10:00</time><div><strong>Corte + barba</strong><span>Cliente 02 · Profissional B</span></div><span class="status confirmed">Confirmado</span></div>
-                <div class="appointment"><time>11:00</time><div><strong>Barba</strong><span>Cliente 03 · Profissional A</span></div><span class="status pending">A confirmar</span></div>
-              </div>
-              <div class="preview-footer"><span class="mini-check">✓</span><span data-demo-note>Agenda e recebimentos da equipe em uma mesma visão.</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="sector-bottom"><div><h3>O projeto pode incluir</h3><ul class="sector-features"><li><svg aria-hidden="true"><use href="#icon-check"/></svg>Agendamento por profissional</li><li><svg aria-hidden="true"><use href="#icon-check"/></svg>Cadastro e histórico de clientes</li><li><svg aria-hidden="true"><use href="#icon-check"/></svg>Serviços, valores e comissões</li><li><svg aria-hidden="true"><use href="#icon-check"/></svg>Recebimentos e despesas</li></ul></div><div><a class="button button-sector" href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20uma%20solu%C3%A7%C3%A3o%20da%20Florindo%20para%20minha%20barbearia%20ou%20sal%C3%A3o%20de%20beleza." target="_blank" rel="noopener noreferrer">Quero uma solução para meu espaço <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a><p class="scope-note">O exemplo apresenta possibilidades. Definimos os recursos conforme o seu negócio.</p></div></div>
-      </div>
-    </section>
-
-    <section class="section sector-section health-sector" id="saude">
-      <div class="container">
-        <div class="section-heading"><div><span class="eyebrow">SAÚDE E BEM-ESTAR</span><h2>Cuidar de pessoas<br>com uma rotina <span>mais organizada.</span></h2></div><p>Para consultórios de fisioterapia, estúdios de pilates e clínicas odontológicas: organização que acompanha o seu jeito de atender.</p></div>
-        <div class="sector-showcase">
-          <div class="sector-photos clinic-photos">
-            <figure class="clinic-main"><img class="" src="assets/health-768.webp" srcset="assets/health-768.webp 768w, assets/health-1536.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), 48vw" width="1536" height="1024" loading="lazy" alt="Profissional de fisioterapia organizando os atendimentos em um notebook."><figcaption>Fisioterapia <span>Atendimentos e acompanhamento.</span></figcaption></figure>
-            <figure><img class="" src="assets/pilates-studio-768.webp" srcset="assets/pilates-studio-768.webp 768w, assets/pilates-studio-1536.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), 48vw" width="1536" height="1024" loading="lazy" alt="Fisioterapeuta acompanhando uma aluna em um reformer de pilates."><figcaption>Pilates <span>Aulas, turmas e pacotes.</span></figcaption></figure>
-            <figure><img class="" src="assets/dental-clinic-768.webp" srcset="assets/dental-clinic-768.webp 768w, assets/dental-clinic-1536.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), 48vw" width="1536" height="1024" loading="lazy" alt="Dentista conversando com uma paciente em um consultório odontológico."><figcaption>Odontologia <span>Agenda e etapas do atendimento.</span></figcaption></figure>
-          </div>
-          <div class="system-preview" data-demo="health">
-            <div class="preview-caption"><span class="preview-dot"></span>EXEMPLO DE SISTEMA <span class="preview-fictitious">Dados fictícios</span></div>
-            <div class="preview-tabs" role="tablist" aria-label="Exemplos para saúde">
-              <button id="health-tab-physio" role="tab" aria-selected="true" aria-controls="health-demo-panel" tabindex="0" data-demo-option="physio">Fisioterapia</button>
-              <button id="health-tab-pilates" role="tab" aria-selected="false" aria-controls="health-demo-panel" tabindex="-1" data-demo-option="pilates">Pilates</button>
-              <button id="health-tab-dental" role="tab" aria-selected="false" aria-controls="health-demo-panel" tabindex="-1" data-demo-option="dental">Odontologia</button>
-            </div>
-            <div id="health-demo-panel" class="preview-panel" role="tabpanel" aria-labelledby="health-tab-physio" tabindex="0">
-              <div class="preview-brand"><span class="mini-mark">F</span><div><strong data-demo-brand>Florindo · Fisioterapia</strong><span>Organização do seu atendimento</span></div><span class="preview-avatar" aria-hidden="true">FM</span></div>
-              <div class="preview-heading"><div><span>INFORMAÇÕES QUE ACOMPANHAM VOCÊ</span><h3 data-demo-title>Agenda de atendimentos</h3></div><span class="preview-badge">Dia de exemplo</span></div>
-              <div class="preview-metrics"><div><span data-metric-label="0">Atendimentos</span><strong data-metric="0">6</strong></div><div><span data-metric-label="1">Pacientes</span><strong data-metric="1">24</strong></div><div><span data-metric-label="2">Confirmados</span><strong data-metric="2">5</strong></div></div>
-              <div class="preview-list-title"><strong data-demo-list-title>Próximos atendimentos</strong><span>Agenda de exemplo</span></div>
-              <div class="appointment-list" data-demo-appointments>
-                <div class="appointment"><time>08:00</time><div><strong>Avaliação funcional</strong><span>Paciente 01 · Fisioterapia</span></div><span class="status confirmed">Confirmado</span></div>
-                <div class="appointment"><time>09:00</time><div><strong>Sessão de fisioterapia</strong><span>Paciente 02 · Acompanhamento</span></div><span class="status confirmed">Confirmado</span></div>
-                <div class="appointment"><time>10:00</time><div><strong>Reavaliação</strong><span>Paciente 03 · Evolução</span></div><span class="status pending">A confirmar</span></div>
-              </div>
-              <div class="preview-footer"><span class="mini-check">✓</span><span data-demo-note>Agenda, avaliações e evolução do paciente em uma mesma rotina.</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="sector-bottom"><div><h3>Possibilidades para o seu atendimento</h3><ul class="sector-features"><li><svg aria-hidden="true"><use href="#icon-check"/></svg>Agenda de pacientes e profissionais</li><li><svg aria-hidden="true"><use href="#icon-check"/></svg>Histórico e acompanhamento</li><li><svg aria-hidden="true"><use href="#icon-check"/></svg>Pacotes e controle de sessões</li><li><svg aria-hidden="true"><use href="#icon-check"/></svg>Recebimentos e relatórios</li></ul></div><div><a class="button button-sector" href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20quero%20conhecer%20as%20possibilidades%20da%20Florindo%20para%20fisioterapia%2C%20pilates%20ou%20odontologia." target="_blank" rel="noopener noreferrer">Vamos conversar sobre minha clínica <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a><p class="scope-note">Cada especialidade tem seu próprio fluxo. O escopo é definido junto com você.</p></div></div>
-      </div>
-    </section>
-
-    <section class="section sector-section commerce-sector" id="comercio">
-      <div class="container">
-        <div class="section-heading"><div><span class="eyebrow">COMÉRCIO E PRESTAÇÃO DE SERVIÇOS</span><h2>Seu negócio em movimento.<br>Sua gestão com <span>mais clareza.</span></h2></div><p>Para lojas, assistências técnicas e empresas de serviços: ferramentas que ajudam a acompanhar clientes, vendas, orçamentos e o financeiro.</p></div>
-        <div class="sector-showcase">
-          <div class="sector-photos beauty-photos"><figure><img class="" src="assets/commerce-768.webp" srcset="assets/commerce-768.webp 768w, assets/commerce-1536.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), 48vw" width="1536" height="1024" loading="lazy" alt="Empreendedora organizando a rotina de sua loja no tablet."><figcaption>Comércio <span>Clientes, vendas e organização.</span></figcaption></figure><figure><img class="" src="assets/business-768.webp" srcset="assets/business-768.webp 768w, assets/business-1536.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), 48vw" width="1536" height="1024" loading="lazy" alt="Profissionais de uma empresa de serviços trabalhando juntos no notebook."><figcaption>Serviços <span>Orçamentos, projetos e prazos.</span></figcaption></figure></div>
-          <div class="system-preview commerce-preview"><div class="preview-caption"><span class="preview-dot"></span>EXEMPLO DE SISTEMA <span class="preview-fictitious">Dados fictícios</span></div><div class="preview-panel"><div class="preview-brand"><span class="mini-mark">F</span><div><strong>Florindo · Meu negócio</strong><span>Clientes e financeiro</span></div><span class="preview-avatar" aria-hidden="true">RF</span></div><div class="preview-heading"><div><span>UMA VISÃO DO SEU DIA A DIA</span><h3>Resumo do mês</h3></div><span class="preview-badge">Mês de exemplo</span></div><div class="preview-metrics"><div><span>Recebimentos</span><strong>R$ 4.800</strong></div><div><span>Despesas</span><strong>R$ 1.950</strong></div><div><span>Saldo</span><strong>R$ 2.850</strong></div></div><div class="preview-chart" aria-label="Gráfico ilustrativo de recebimentos por semana"><span>Recebimentos por semana</span><div class="chart-bars"><div><i style="height:44%"></i><small>Sem. 1</small></div><div><i style="height:70%"></i><small>Sem. 2</small></div><div><i style="height:57%"></i><small>Sem. 3</small></div><div><i style="height:88%"></i><small>Sem. 4</small></div></div></div><div class="preview-footer"><span class="mini-check">✓</span>Entenda o movimento do negócio e acompanhe os próximos passos.</div></div></div>
-        </div>
-        <div class="sector-bottom"><div><h3>Organização que faz sentido para você</h3><ul class="sector-features"><li><svg aria-hidden="true"><use href="#icon-check"/></svg>Cadastro e relacionamento com clientes</li><li><svg aria-hidden="true"><use href="#icon-check"/></svg>Vendas, orçamentos e serviços</li><li><svg aria-hidden="true"><use href="#icon-check"/></svg>Contas a pagar e a receber</li><li><svg aria-hidden="true"><use href="#icon-check"/></svg>Relatórios para acompanhar a rotina</li></ul></div><div><a class="button button-sector" href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20um%20sistema%20personalizado%20para%20meu%20com%C3%A9rcio%20ou%20empresa%20de%20servi%C3%A7os." target="_blank" rel="noopener noreferrer">Quero organizar meu negócio <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a><p class="scope-note">Estoque, emissão fiscal e integrações são avaliados conforme a necessidade do projeto.</p></div></div>
-      </div>
-    </section>
-
-    <section class="section solutions" id="solucoes">
-      <div class="container">
-        <div class="section-heading"><div><span class="eyebrow">SOLUÇÕES FLORINDO</span><h2>Sua próxima etapa<br>começa com <span>mais clareza.</span></h2></div><p>Organize a operação, conecte pessoas e simplifique tarefas. Começamos pelo que sua empresa precisa resolver.</p></div>
-        <div class="solution-grid">
-          <article class="solution-card"><div class="card-top"><svg class="line-icon" aria-hidden="true"><use href="#icon-system"/></svg><span>01</span></div><h3>Sistemas de gestão</h3><p>Uma visão mais organizada da rotina, dos clientes e das informações do seu negócio.</p><ul><li>Cadastros e processos</li><li>Controle financeiro</li><li>Relatórios e indicadores</li></ul><a class="text-link" href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener noreferrer">Quero organizar minha gestão <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a></article>
-          <article class="solution-card"><div class="card-top"><svg class="line-icon" aria-hidden="true"><use href="#icon-mobile"/></svg><span>02</span></div><h3>Aplicativos e sites</h3><p>Experiências digitais para aproximar sua empresa de clientes e facilitar o trabalho da equipe.</p><ul><li>Plataformas para web</li><li>Soluções para celular</li><li>Sites para apresentar e vender</li></ul><a class="text-link" href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20um%20aplicativo%20ou%20site%20para%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer">Vamos criar meu projeto <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a></article>
-          <article class="solution-card"><div class="card-top"><svg class="line-icon" aria-hidden="true"><use href="#icon-spark"/></svg><span>03</span></div><h3>Automações e IA</h3><p>Transforme tarefas repetitivas em fluxos mais práticos, com inteligência onde ela faz sentido.</p><ul><li>Rotinas automatizadas</li><li>Integração de informações</li><li>Apoio ao atendimento e à análise</li></ul><a class="text-link" href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20quero%20identificar%20oportunidades%20de%20automa%C3%A7%C3%A3o%20na%20minha%20empresa." target="_blank" rel="noopener noreferrer">Simplifique minha rotina <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section about" id="sobre">
-      <div class="container about-grid"><div><span class="eyebrow">PRÓXIMOS DO SEU NEGÓCIO</span><h2>Uma boa solução<br>começa com uma<br><span>boa conversa.</span></h2><p>A Florindo Sistemas transforma necessidades do dia a dia em ferramentas digitais. O projeto começa pela sua rotina e evolui com a sua participação.</p><a class="text-link" href="#contato">Converse com a Florindo <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a></div><ol class="process-list"><li><span>01</span><div><h3>Entendemos seu desafio</h3><p>Conversamos sobre a operação, as dificuldades e o que você quer melhorar.</p></div></li><li><span>02</span><div><h3>Planejamos a solução</h3><p>Definimos juntos funcionalidades, prioridades, proposta e prazo.</p></div></li><li><span>03</span><div><h3>Construímos com você</h3><p>Apresentamos o projeto, ajustamos os detalhes e preparamos a implantação.</p></div></li><li><span>04</span><div><h3>Acompanhamos a evolução</h3><p>O suporte e as próximas melhorias são definidos conforme o projeto contratado.</p></div></li></ol></div>
-    </section>
-
-    <section class="section faq"><div class="container faq-grid"><div><span class="eyebrow">ANTES DE COMEÇAR</span><h2>Você pode<br><span>perguntar.</span></h2></div><div class="faq-list"><details><summary>Como conhecer as apostilas Caminhos?</summary><p>Veja as páginas reais apresentadas na seção Florindo Educação e fale conosco para conhecer a proposta de Projeto de Vida para sua escola.</p></details><details><summary>Vocês desenvolvem outros materiais didáticos?</summary><p>Sim. Desenvolvemos apostilas para vestibulares, ENEM, preparatórios militares e outros projetos educacionais, com escopo e público definidos junto à instituição.</p></details><details><summary>O sistema pode ser feito para minha rotina?</summary><p>Sim. Começamos entendendo seus processos para definir uma solução adequada às suas necessidades. Funcionalidades e integrações são combinadas na proposta.</p></details><details><summary>Funciona no computador e no celular?</summary><p>Podemos planejar uma plataforma web, uma experiência para celular ou ambas. A escolha depende da rotina de uso e dos dispositivos da sua equipe.</p></details><details><summary>Como são definidos o valor e o prazo?</summary><p>Depois de uma conversa sobre seu projeto, apresentamos uma proposta com escopo, valor e prazo. Assim, você sabe o que está contratando antes do desenvolvimento.</p></details><details><summary>Preciso começar com um projeto grande?</summary><p>Podemos começar por uma necessidade específica, com uma solução simples e prioridades bem definidas. O investimento depende do escopo; você conhece a proposta antes de decidir.</p></details><details><summary>Já uso um sistema. A Florindo pode me ajudar?</summary><p>Conversamos sobre o que já funciona e o que ainda precisa melhorar. Podemos planejar uma solução para uma necessidade específica e avaliar integrações quando fizerem sentido.</p></details><details><summary>A Florindo trabalha apenas com educação?</summary><p>A educação é o nosso foco, com materiais didáticos e sistemas escolares. Também criamos sistemas para barbearias, salões, fisioterapia, pilates, comércio e outros negócios.</p></details></div></div></section>
-
-    <section class="contact" id="contato"><div class="container contact-grid"><div><span class="eyebrow light">VAMOS TIRAR SUA IDEIA DO PAPEL?</span><h2>O próximo passo<br>do seu negócio <span>começa aqui.</span></h2><p>Conte o que você precisa organizar, melhorar ou criar. Vamos encontrar um caminho juntos.</p><a class="contact-phone" href="tel:+5519935024102">(19) 93502-4102</a></div><div class="contact-box"><h3>Fale diretamente com a Florindo</h3><p>Uma conversa para entender seu desafio e as possibilidades do projeto.</p><a class="button button-whatsapp" href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Florindo%20Sistemas%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Converse pelo WhatsApp <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a><a class="email-link" href="mailto:Florindoeducacao@gmail.com?subject=Projeto%20com%20a%20Florindo%20Sistemas">Prefere e-mail? Envie sua ideia ↗</a></div></div></section>
-  </main>
-  <footer><div class="container footer-grid"><div><a class="brand" href="#inicio" aria-label="Florindo Sistemas, início"><img src="assets/logo-florindo.svg" width="48" height="48" alt=""><span>FLORINDO<small>SISTEMAS</small></span></a><p>Tecnologia próxima de quem faz acontecer.</p></div><div class="footer-links"><a href="#solucoes">Soluções</a><a href="#sistemas">Sistemas</a><a href="#educacao">Florindo Educação</a><a href="#contato">Contato</a></div><div class="footer-contact"><a href="tel:+5519935024102">(19) 93502-4102</a><a href="mailto:Florindoeducacao@gmail.com">Florindoeducacao@gmail.com</a></div></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Florindo Sistemas.</span><span>Imagens e exemplos de sistemas ilustrativos.</span></div></footer>
-  <a class="floating-whatsapp" href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Florindo%20Sistemas." target="_blank" rel="noopener noreferrer" aria-label="Falar com a Florindo Sistemas no WhatsApp"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><use href="#icon-whatsapp"/></svg><span>Fale com a Florindo</span></a>
-</body>
-</html>
-
-
-
-
+<body id="inicio">
+<header class="wrap">
+<a class="brand" href="#inicio"><img src="assets/logo-florindo.svg" alt=""><span>FLORINDO<small>SISTEMAS</small></span></a>
+<nav><a href="#solucoes">Soluções</a><a href="#segmentos">Segmentos</a><a href="#contato">Contato</a></nav>
+<a class="btn" href="#contato">Pedir orçamento</a>
+</header>
+<main>
+<section class="hero wrap">
+<div><span class="tag">Software sob medida</span>
+<h1>Seu negócio,<br>com menos<br><em>trabalho manual.</em></h1>
+<p>Criamos sistemas, sites e automações com IA para você organizar a agenda, acompanhar pagamentos e atender melhor seus clientes.</p>
+<div class="actions"><a class="btn" href="#contato">Falar sobre meu projeto</a><a href="#segmentos">Ver exemplos</a></div></div>
+<div class="photo"><img src="assets/business-1536.webp" srcset="assets/business-768.webp 768w, assets/business-1536.webp 1536w" sizes="(max-width:920px) 90vw, 550px" alt="Duas pessoas conferindo informações em um notebook" fetchpriority="high">
+<div class="note"><i aria-hidden="true">✓</i><div><strong>Agendamento confirmado</strong><small>Lembrete enviado ao cliente</small></div></div></div>
+</section>
+<section id="solucoes"><div class="wrap"><span class="tag">Soluções</span><h2>Onde sua equipe perde tempo?</h2>
+<div class="grid">
+<article><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="4" width="26" height="24" rx="4"/><path d="M3 11h26M11 11v17M16 17h8m-8 5h5"/></svg><h3>Sistemas de gestão</h3><p>Reúna cadastros, agenda e financeiro em um só lugar. Cada pessoa da equipe acessa as informações que precisa para trabalhar.</p></article>
+<article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14 4Q15 16 27 17Q15 18 14 30Q13 18 1 17Q13 16 14 4ZM25 2v8m-4-4h8"/></svg><h3>Automações e IA</h3><p>Automatize lembretes e transforme áudios em rascunhos de relatórios ou orçamentos. Você revisa antes de enviar.</p></article>
+<article><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="4" width="24" height="19" rx="3"/><path d="M2 10h24M7 7h1m3 0h1"/><rect x="19" y="14" width="11" height="15" rx="2" fill="#092f46"/><path d="M24 26h1"/></svg><h3>Sites e aplicativos</h3><p>Apresente seus serviços, receba pedidos de orçamento e permita que o cliente agende pelo celular, mesmo fora do horário comercial.</p></article>
+</div></div></section>
+<section id="segmentos" class="wrap"><span class="tag">Na prática</span><h2>Como funciona no seu setor?</h2><div class="grid">
+<article><img src="assets/health-768.webp" alt="" loading="lazy"><h3>Clínicas e consultórios</h3><p>Organize atendimentos por profissional, registre a evolução do paciente e acompanhe as sessões de cada convênio.</p><a href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Florindo%20Sistemas%20e%20gostaria%20de%20conversar%20sobre%20um%20sistema%20para%20minha%20cl%C3%ADnica.">Conversar sobre minha clínica</a></article>
+<article><img src="assets/barbershop-768.webp" alt="" loading="lazy"><h3>Barbearias e salões</h3><p>Mostre horários livres, permita remarcações e acompanhe os serviços e as comissões de cada profissional.</p><a href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Florindo%20Sistemas%20e%20gostaria%20de%20conversar%20sobre%20um%20sistema%20para%20meu%20sal%C3%A3o%20ou%20barbearia.">Conversar sobre meu salão ou barbearia</a></article>
+<article><img src="assets/commerce-768.webp" alt="" loading="lazy"><h3>Comércio e serviços</h3><p>Monte um orçamento, acompanhe a aprovação do cliente e veja quanto ainda falta receber por pedido.</p><a href="https://wa.me/5519935024102?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Florindo%20Sistemas%20e%20gostaria%20de%20conversar%20sobre%20um%20sistema%20para%20meu%20com%C3%A9rcio%20ou%20empresa%20de%20servi%C3%A7os.">Conversar sobre meu comércio ou empresa de serviços</a></article>
+</div></section>
+<section id="contato"><div class="wrap contact"><div><span class="tag">Contato</span><h2>O que você quer simplificar?</h2><p>Escolha um assunto e conte pelo WhatsApp como sua empresa trabalha hoje. Vamos conversar sobre as funcionalidades, o prazo e o orçamento.</p></div>
+<div><label for="tema">Quero conversar sobre</label><select id="tema"><option>Um sistema sob medida</option><option>Automação e inteligência artificial</option><option>Um site ou aplicativo</option><option>Melhorias em um sistema existente</option><option>Outra ideia</option></select>
+<a class="btn" id="wa" href="https://wa.me/5519935024102">Abrir WhatsApp</a></div></div></section>
+</main>
+<footer class="wrap"><strong>© 2026 Florindo Sistemas</strong><a href="tel:+5519935024102">(19) 93502-4102</a><a href="mailto:florindosistemas@gmail.com">florindosistemas@gmail.com</a><a href="#inicio">Voltar ao topo</a></footer>
+<script>
+const topic = document.querySelector('#tema');
+function updateContact(){
+  document.querySelector('#wa').href='https://wa.me/5519935024102?text='+encodeURIComponent('Olá, vim pelo site da Florindo Sistemas. Gostaria de conversar sobre '+topic.value.toLowerCase()+'.');
+}
+topic.addEventListener('change',updateContact);
+window.addEventListener('pageshow',updateContact);
+updateContact();
+</script>
+</body></html>
